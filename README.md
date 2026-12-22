@@ -1,6 +1,6 @@
 # Hey there! 👋 I'm Mohnish Chaudhari
 
-**•AI & Agentic Systems Enthusiast • IoT Developer • Robotics Enthusiast • Environmental Engineering Research•**
+**•AI & Agentic Systems Enthusiast • IoT Developer • Robotics Enthusiast • Environmental Engineering Enthusiast•**
 
 Student developer learning how AI, IoT and robotics work at their intersection. Currently focused on practical IoT prototypes, and making high-impact projects that solve real-world problems.
 
@@ -19,8 +19,6 @@ Student developer learning how AI, IoT and robotics work at their intersection. 
 ## 🚀 About Me
 
 I am a student building tangible IoT systems and learning new things. I lead projects end-to-end — from hardware design and embedded systems to AI models and deployment. I enjoy turning research into practical applications and sharing knowledge with the community.
-
-**Looking for:** Research internships, mentorship, and collaborative projects.
 
 ---
 
